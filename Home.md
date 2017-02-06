@@ -1,6 +1,7 @@
-# The new PGR management system for the University of Lincoln
+# The new PGR management system for the College of Science, University of Lincoln
 
 A [prototype of a PGR management](https://github.com/jamie-lord/PGRs) system had been implemented by CompSci student [Jamie Lord](https://github.com/jamie-lord). While this has been shown as working in principle, it is not yet fit for purpose for a deployment to the college level. The current prototype is available at http://pgr.network.uni/.
+
 
 ## Aims & Objectives
 
@@ -31,6 +32,12 @@ The aim of this project is to "support and facilitate a more efficient and effec
 1. **Supporting the College/University** via
   1. providing a full (dated) trail of communication and forms submitted by students for visa procedures
   1. offering statistical analyses regarding delays and PGR journey progress to inform regulation revision and general reporting
+
+Secondary (and non-funcitonal) objectives
+
+1. openness to potentially allow rollout to the whole institution
+1. flexibility to facilitate changes in regulations (in terms of timeline, forms, approval procedures)
+1. clearly structured user and role management, utilising university SSO to ease login procedures and role assignment.
 
 ## Implementation Options
 
