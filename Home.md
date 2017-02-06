@@ -1,6 +1,6 @@
 # The new PGR management system for the University of Lincoln
 
-A [prototype of a PGR management](https://github.com/jamie-lord/PGRs) system had been implemented by CompSci student [Jamie Lord](https://github.com/jamie-lord). While this has been shown as working in principle, it is not yet fit for purpose for a deployment to the college level. 
+A [prototype of a PGR management](https://github.com/jamie-lord/PGRs) system had been implemented by CompSci student [Jamie Lord](https://github.com/jamie-lord). While this has been shown as working in principle, it is not yet fit for purpose for a deployment to the college level. The current prototype is available at http://pgr.network.uni/.
 
 ## Aims & Objectives
 
@@ -32,6 +32,21 @@ The aim of this project is to "support and facilitate a more efficient and effec
   1. providing a full (dated) trail of communication and forms submitted by students for visa procedures
   1. offering statistical analyses regarding delays and PGR journey progress to inform regulation revision and general reporting
 
+## Implementation Options
+
+The following options are considered
+
+1. Improve the existing prototype (based on [PHP lavarel](https://laravel.com/) and [MySQL](https://www.mysql.com/):
+  * Pros: Existing prototype that has been shown to be working for many use cases already, simple deployment and tailored interface for the different user groups. Ease of integration with regulatory workflows and intuitive UI, relatively cheap with experienced developers available and application framework existing.
+  * Cons: Extra work to be done to integrate with university systems (single sign-on, document repository)
+1. Implement a SharePoint app
+  * Pros: good integration with central university system, unified login
+  * Cons: cumbersome UI, lack of flexibility to provide active support in workflows, lack of experienced developers (longer development time, expensive)
+1. Blackboard
+  * Pros: Existing technology, cheap
+  * Cons: extremely inefficient to implement procedures and support workflows, Unintuitive UI, no flexibility and guidance through regulatory processes
+
+It is recommended to use the existing prototype and develop it further, option 1.
 
 ## Specific features requests and initial requirements identified by College of Science PGR Administrators
 
